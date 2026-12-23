@@ -30,6 +30,20 @@ My work combines the practical discipline of analytics—defining a decision, va
 
 ## Featured Analytics Projects
 
+### Flagship — [California Healthcare Pulse](https://github.com/ksitcode00/ca-healthcare-pulse)
+
+**Context:** End-to-end California healthcare & policy analytics warehouse | 14 official public datasets (`117,265` records)
+
+**What I built:** A reproducible **DuckDB SQL + `dbt-duckdb` star-schema warehouse** linking CA HCAI 2024 hospital financials, provider supply, and ED utilization to CMS FY 2026 HRRP (`100.0%` crosswalk match) and CDC PLACES SDOH indicators — validated by **18/18 SQL QA checks** and **16/16 passing `dbt` data tests**, paired with an **Empirical Bayes funnel plot**, **2016–2024 longitudinal Mixed-Effects/DiD**, **Net-ROI simulator**, **interactive SQL explorer**, **2-page LaTeX Policy Brief PDF**, and **bilingual (`EN | 中文`) dashboard**.
+
+`DuckDB SQL` · `dbt-duckdb` · `Python` · `Biostatistics` · `Empirical Bayes` · `Tableau-Ready Exports`
+
+[Live Dashboard](https://ksitcode00.github.io/ca-healthcare-pulse/) · [2-Page Policy Brief (PDF)](https://ksitcode00.github.io/ca-healthcare-pulse/CA_Healthcare_Policy_Brief.pdf) · [GitHub & SQL](https://github.com/ksitcode00/ca-healthcare-pulse)
+
+![California Healthcare Pulse live interactive bilingual dashboard](assets/ca-healthcare-pulse.png)
+
+---
+
 ### 01 — [SF Transit Pulse](https://github.com/ksitcode00/sf-transit-pulse-site)
 
 **Context:** Independent public-transit decision-support product | Auto-updating bilingual web application
